@@ -1,0 +1,82 @@
+{
+  "zh-Hans": [
+    "家里",
+    "听证席",
+    "街坊",
+    "局里",
+    "断线",
+    "公话",
+    "相馆",
+    "私台"
+  ],
+  "en": [
+    "Home",
+    "Hearing",
+    "Block",
+    "Office",
+    "Unplug",
+    "Booth",
+    "Studio",
+    "Radio"
+  ],
+  "ja": [
+    "自宅",
+    "公聴会",
+    "ご近所",
+    "電話局",
+    "切る",
+    "公衆電話",
+    "写真館",
+    "私設局"
+  ],
+  "ko": [
+    "집",
+    "청문회",
+    "이웃",
+    "전화국",
+    "끊기",
+    "공중전화",
+    "사진관",
+    "개인국"
+  ],
+  "fr": [
+    "Maison",
+    "Audience",
+    "Voisins",
+    "Central",
+    "Couper",
+    "Cabine",
+    "Studio",
+    "Radio"
+  ],
+  "es": [
+    "Casa",
+    "Sala",
+    "Barrio",
+    "Central",
+    "Cortar",
+    "Cabina",
+    "Estudio",
+    "Radio"
+  ],
+  "pt-BR": [
+    "Casa",
+    "Sessão",
+    "Bairro",
+    "Central",
+    "Desligar",
+    "Orelhão",
+    "Estúdio",
+    "Rádio"
+  ],
+  "de": [
+    "Daheim",
+    "Anhörung",
+    "Nachbarn",
+    "Amt",
+    "Trennen",
+    "Zelle",
+    "Studio",
+    "Funk"
+  ]
+}

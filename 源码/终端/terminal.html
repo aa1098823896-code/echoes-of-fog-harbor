@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>无人知晓 · 夜航工作台</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--night:#090e18;--signal:#ffcc7b;--sea:#74dbbd;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--night);color:var(--signal);font:16px "PingFang SC",sans-serif;overscroll-behavior:none}
+main{display:grid;width:100vw;height:100dvh;place-items:safe center}
+#console{display:block;image-rendering:pixelated;position:relative;touch-action:none;user-select:none;outline:none;-webkit-tap-highlight-color:transparent}
+#ime{position:fixed;left:50%;top:38%;width:1px;height:1px;opacity:.01;padding:0;border:0;background:transparent;outline:none;color:transparent;pointer-events:none;font-size:16px;}
+.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+#status{position:fixed;inset:0;display:grid;place-content:center;gap:1em;text-align:center;pointer-events:none;color:var(--sea);background:var(--night);font:15px monospace}
+[hidden]{display:none!important}
+</style>
+</head>
+<body><main>
+<canvas id="console" tabindex="0" width="480" height="270" role="application" aria-label="夜航工作台。空格暂停，左右回看，按问号查看键盘操作。"></canvas>
+<input id="ime" aria-label="输入文字" maxlength="96" autocomplete="off" autocorrect="off" spellcheck="false">
+<div class="sr" id="announce" aria-live="polite"></div>
+<div id="status">夜航　·　正在接通</div>
+</main>
+<!--LICENSE-->
+<!--JS-->
+</body></html>
